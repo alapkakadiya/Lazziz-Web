@@ -1,0 +1,62 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package demo;
+
+import static java.lang.Boolean.FALSE;
+import static java.lang.Boolean.TRUE;
+import java.util.Scanner;
+
+/**
+ *
+ * @author HP
+ */
+public class Demo {
+
+    public static void Question() {
+        String q,ans;
+        System.out.println("Hey ! ");
+        Scanner sc=new Scanner(System.in);
+        System.out.println(" Wanted to ask a Question ? ");
+        q = sc.nextLine();
+        System.out.println(" Um , I Like you a lot.");
+        
+        System.out.println("D0 you like me as well ? ");
+        ans = sc.nextLine();
+        
+        boolean Accept = FALSE;
+        
+        while( ! Accept)
+        {
+            if(ans.equals("Yes"))
+            {
+                String s;
+                System.out.println("Do you want to become my GirlFriend ? YES | NO");
+                s=sc.nextLine();
+                if(s.equals("YES"))
+                {
+                    Accept = TRUE;
+                }
+                else
+                {
+                    System.out.println("Become a best friend");
+                }
+                
+            }
+        }
+        
+    }
+    
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        // TODO code application logic here
+        
+        Question();
+        System.out.println("");
+    }
+
+    
+}

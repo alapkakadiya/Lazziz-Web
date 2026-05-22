@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact form</title>
+</head>
+<body>
+    <h1>Do You Have Anything in Mind?</h1>
+       
+    <div id="appointment" class="appointment scroll">
+    <div class="appointment_wapper ptb50">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <form class="from_wapper" id="contact-form" action="mail.php" method="post">
+              <div class="form-row">
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <input type="text" name="name" class="form-control" placeholder="Your Name *">
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <input type="text" name="number" class="form-control" placeholder="Phone Number *">
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <input type="email" name="email" class="form-control" placeholder="Email *">
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <input type="text" name="subjects" class="form-control" placeholder="Subject *">
+                  </div>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="col-md-12">
+                  <div class="form-group">
+                    <textarea type="text" class="form-control" name="message" placeholder="Message"></textarea>
+                  </div>
+                </div>
+              </div>
+              <button type="submit" class="button01">Send Message</button>
+              <p class="form-messege"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+    
+    
+     
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script> 
+<script type="text/javascript" src="https://code.jquery.com/jquery-1.12.0.min.js"></script>
+<script type="text/javascript" src="js/ajax-mail.js"></script> 
+    
+</body>
+</html>
